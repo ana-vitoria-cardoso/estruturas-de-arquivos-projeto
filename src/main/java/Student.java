@@ -66,4 +66,14 @@ public class Student {
         this.creditHours += credits;
     }
 
+    @Override
+        public String toString() {
+            return "Student{" +
+                "id='" + id + '\'' +
+                ", name='" + name + '\'' +
+                ", address='" + address + '\'' +
+                ", enrollmentDate=" + enrollmentDate +
+                ", creditHours=" + creditHours +
+                '}';
+        }
 }

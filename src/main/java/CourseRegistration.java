@@ -49,4 +49,13 @@ public class CourseRegistration {
         this.grade = grade;
     }
 
+    @Override
+    public String toString() {
+        return "CourseRegistration{" +
+            "courseId='" + courseId + '\'' +
+            ", studentId='" + studentId + '\'' +
+            ", creditHours=" + creditHours +
+            ", grade=" + grade +
+            '}';
+        }
 }
